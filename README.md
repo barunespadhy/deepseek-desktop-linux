@@ -1,3 +1,5 @@
+# This repository is now archived since Opencode essentially does a better job of being a good harness on Linux.
+
 # DeepSeek Harness for Linux
 
 A tiny desktop shell that wraps [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)
